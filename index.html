@@ -1,1 +1,126 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TIANHENG / ECLIPSE</title><style>body{margin:0 auto;width:92%;max-width:170vh;background:#06090e;color:#d6e1eb;font:14px system-ui}header,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:4vh 0}h1{font:clamp(19px,3vw,43px) Georgia;letter-spacing:.16em;margin:0}span,a{color:#efca92}a{text-decoration:none}small{letter-spacing:.16em}video{display:block;width:100%;aspect-ratio:1920/804;background:black}</style><header><h1><span>TIANHENG</span> / ECLIPSE</h1><small>90 SEC &nbsp; · &nbsp; 24 FPS &nbsp; · &nbsp; 2.39:1</small></header><video controls playsinline poster="poster.jpg" preload="metadata" src="eclipse.mp4"></video><footer><small>ORIGINAL SCORE &nbsp; / &nbsp; ZENITH</small><a href="eclipse.mp4" download>Download film ↓</a></footer></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TIANHENG / ECLIPSE — Screening Room</title>
+  <style>
+    :root{--bg:#04070c;--panel:#0b111a;--line:rgba(150,180,210,.16);--text:#dbe6f0;--gold:#efca92;--muted:#8fa2b6}
+    *{box-sizing:border-box}
+    body{margin:0;background:radial-gradient(circle at 20% 0%,rgba(65,90,130,.18),transparent 42%),var(--bg);color:var(--text);font:14px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:var(--gold);text-decoration:none}
+    .wrap{width:min(1240px,92vw);margin:0 auto;padding:5vh 0 7vh}
+    .top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:34px}
+    h1{font-family:Georgia,serif;font-size:clamp(30px,5vw,58px);letter-spacing:.16em;margin:0;line-height:1.1;color:#fff}
+    h1 span{color:var(--gold)}
+    .label{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+    .nav{display:flex;gap:18px;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+    section{margin-bottom:42px}
+    .section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin:0 0 16px}
+    h2{font-size:clamp(18px,2.4vw,28px);letter-spacing:.14em;text-transform:uppercase;margin:0;color:#fff}
+    .meta{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+    .video-frame{overflow:hidden;border:1px solid var(--line);border-radius:18px;background:#000;box-shadow:0 26px 60px rgba(0,0,0,.36)}
+    video{display:block;width:100%;aspect-ratio:3840/1608;background:#000}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+    .card{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+    .card:hover{transform:translateY(-3px);border-color:rgba(239,202,146,.48);box-shadow:0 18px 34px rgba(0,0,0,.28)}
+    .card video{aspect-ratio:1376/576;object-fit:cover}
+    .caption{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px 14px}
+    .title{color:#f2f7fb;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+    .duration{font-size:11px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase}
+    .note{color:var(--muted);margin:0 0 18px;font-size:13px}
+    footer{border-top:1px solid var(--line);margin-top:46px;padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+    @media (max-width:640px){.section-head{align-items:flex-start;flex-direction:column}.meta{white-space:normal}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <div>
+        <h1><span>TIANHENG</span> / ECLIPSE</h1>
+        <div class="label">90 SEC &nbsp;·&nbsp; 24 FPS &nbsp;·&nbsp; 2.39 : 1</div>
+      </div>
+      <nav class="nav"><a href="#preview">4K Preview</a><a href="#gundam">Muse Gundam</a></nav>
+    </header>
+
+    <main>
+      <section>
+        <div class="section-head">
+          <h2>Feature Film</h2>
+          <span class="meta">1080P Web Master</span>
+        </div>
+        <div class="video-frame">
+          <video controls playsinline preload="metadata" poster="poster.jpg" src="eclipse.mp4"></video>
+        </div>
+      </section>
+
+      <section id="preview">
+        <div class="section-head">
+          <h2>Tianheng Eclipse — 4K Preview</h2>
+          <span class="meta">3840 × 1608 &nbsp;·&nbsp; H.264</span>
+        </div>
+        <p class="note">Compressed web preview from the 8K master: 90 seconds, optimized for browser playback.</p>
+        <div class="video-frame">
+          <video controls playsinline preload="metadata" poster="tianheng-4k-preview.jpg" src="tianheng-eclipse-4k.mp4"></video>
+        </div>
+      </section>
+
+      <section id="gundam">
+        <div class="section-head">
+          <h2>Muse Gundam</h2>
+          <span class="meta">8 AI Shots &nbsp;·&nbsp; 10 SEC</span>
+        </div>
+        <p class="note">Generated short sequence highlights. Videos start on demand to save bandwidth.</p>
+        <div class="grid">
+          <figure class="card">
+            <video controls playsinline preload="none" poster="muse-gundam/posters/gundam-nebula.jpg" src="muse-gundam/gundam-nebula.mp4"></video>
+            <figcaption class="caption"><span class="title">Gundam Nebula</span><span class="duration">10s</span></figcaption>
+          </figure>
+          <figure class="card">
+            <video controls playsinline preload="none" poster="muse-gundam/posters/guardian-barrier.jpg" src="muse-gundam/guardian-barrier.mp4"></video>
+            <figcaption class="caption"><span class="title">Guardian Barrier</span><span class="duration">10s</span></figcaption>
+          </figure>
+          <figure class="card">
+            <video controls playsinline preload="none" poster="muse-gundam/posters/mega-beam-cannon.jpg" src="muse-gundam/mega-beam-cannon.mp4"></video>
+            <figcaption class="caption"><span class="title">Mega Beam Cannon</span><span class="duration">10s</span></figcaption>
+          </figure>
+          <figure class="card">
+            <video controls playsinline preload="none" poster="muse-gundam/posters/celestial-gods-part-1.jpg" src="muse-gundam/celestial-gods-part-1.mp4"></video>
+            <figcaption class="caption"><span class="title">Celestial Gods · I</span><span class="duration">10s</span></figcaption>
+          </figure>
+          <figure class="card">
+            <video controls playsinline preload="none" poster="muse-gundam/posters/celestial-gods-part-3.jpg" src="muse-gundam/celestial-gods-part-3.mp4"></video>
+            <figcaption class="caption"><span class="title">Celestial Gods · III</span><span class="duration">10s</span></figcaption>
+          </figure>
+          <figure class="card">
+            <video controls playsinline preload="none" poster="muse-gundam/posters/asteroid-belt.jpg" src="muse-gundam/asteroid-belt.mp4"></video>
+            <figcaption class="caption"><span class="title">Asteroid Belt</span><span class="duration">10s</span></figcaption>
+          </figure>
+          <figure class="card">
+            <video controls playsinline preload="none" poster="muse-gundam/posters/lunar-surface.jpg" src="muse-gundam/lunar-surface.mp4"></video>
+            <figcaption class="caption"><span class="title">Lunar Surface</span><span class="duration">10s</span></figcaption>
+          </figure>
+          <figure class="card">
+            <video controls playsinline preload="none" poster="muse-gundam/posters/final-charge.jpg" src="muse-gundam/final-charge.mp4"></video>
+            <figcaption class="caption"><span class="title">Final Charge</span><span class="duration">10s</span></figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Original Score &nbsp;/&nbsp; Zenith</span>
+      <span><a href="eclipse.mp4" download>Feature Film ↓</a> &nbsp;·&nbsp; <a href="tianheng-eclipse-4k.mp4" download>4K Preview ↓</a></span>
+    </footer>
+  </div>
+  <script>
+    document.querySelectorAll("video").forEach(video => {
+      video.addEventListener("play", () => {
+        document.querySelectorAll("video").forEach(other => {
+          if (other !== video) other.pause();
+        });
+      });
+    });
+  </script>
+</body>
+</html>
